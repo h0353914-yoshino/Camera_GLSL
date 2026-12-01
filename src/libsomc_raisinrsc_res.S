@@ -734,7 +734,7 @@ vs_RSN_40:
 ve_RSN_40:
 .long (fe_RSN_40 - fs_RSN_40)
 fs_RSN_40:
-.incbin "raisin/p005.frag"
+.incbin "raisin/p041.frag"
 .byte 0
 fe_RSN_40:
 e_RSN_40:
@@ -752,7 +752,7 @@ vs_RSN_41:
 ve_RSN_41:
 .long (fe_RSN_41 - fs_RSN_41)
 fs_RSN_41:
-.incbin "raisin/p006.frag"
+.incbin "raisin/p042.frag"
 .byte 0
 fe_RSN_41:
 e_RSN_41:
@@ -842,7 +842,7 @@ vs_RSN_46:
 ve_RSN_46:
 .long (fe_RSN_46 - fs_RSN_46)
 fs_RSN_46:
-.incbin "raisin/p015.frag"
+.incbin "raisin/p047.frag"
 .byte 0
 fe_RSN_46:
 e_RSN_46:
@@ -860,7 +860,7 @@ vs_RSN_47:
 ve_RSN_47:
 .long (fe_RSN_47 - fs_RSN_47)
 fs_RSN_47:
-.incbin "raisin/p016.frag"
+.incbin "raisin/p048.frag"
 .byte 0
 fe_RSN_47:
 e_RSN_47:
